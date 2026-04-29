@@ -1,0 +1,10 @@
+[
+  {
+    "salary_id": "SAL004",
+    "emp_id": "EMP001",
+    "daily_wage": 1110.0,
+    "working_days": 30,
+    "total_salary": 33300.0,
+    "calculation_date": "2026-04-29 12:36:55"
+  }
+]
